@@ -1,0 +1,6 @@
+{
+  "name": "Vocatio",
+  "description": "Aplicación móvil interactiva de orientación vocacional que implementa un Sistema Experto de IA Simbólica basado en un Árbol Binario de Decisión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
